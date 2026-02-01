@@ -130,7 +130,7 @@ export default function ContentSafetyPage() {
                             Content Safety for<br />Your Growing Child
                         </h1>
                         <p className="text-lg md:text-xl text-text-dim leading-relaxed max-w-[700px] mx-auto">
-                            Kids need the internet, but not all of it, and not all at once. Komal applies age-based access across content types, using clear rules and context rather than blanket bans.
+                            Kids need the internet, but not all of it, and not all at once. Komal helps you set up age-based access across 30+ content types, with clear rules rather than blanket bans.
                         </p>
                     </div>
                 </div>

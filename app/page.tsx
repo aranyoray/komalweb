@@ -65,7 +65,7 @@ export default function Home() {
     {
       question: "What is Komal?",
       answer:
-        "Komal is a hyper-personalised digital guardian for children ages 3-12 that uses real-time behavioural AI to understand how your child feels and learns. Unlike traditional apps that only track clicks, Komal reads gaze patterns, touch interactions, and micro-expressions to adapt learning moment-by-moment.",
+        "Komal is a hyper-personalized digital guardian for children ages 3-12 that uses real-time behavioral AI to understand how your child feels and learns. Unlike traditional apps that only track clicks, Komal reads gaze patterns, touch interactions, and micro-expressions to adapt learning moment-by-moment.",
     },
     {
       question: "How does Komal protect my child's privacy?",
@@ -75,7 +75,7 @@ export default function Home() {
     {
       question: "Does Komal diagnose my child?",
       answer:
-        "No. Komal provides insights and understanding, not medical or psychological diagnoses. We never label, categorise, or make diagnostic claims.",
+        "No. Komal provides insights and understanding, not medical or psychological diagnoses. We never label, categorize, or make diagnostic claims.",
     },
     {
       question: "What age is Komal designed for?",
@@ -85,7 +85,7 @@ export default function Home() {
     {
       question: "How does the real-time adaptation work?",
       answer:
-        "Komal processes behavioural signals in real-time (under ~200ms). When your child hesitates, shows frustration, or loses attention, the app adapts pacing, tone, and difficulty automatically.",
+        "Komal processes behavioral signals in real-time (under ~200ms). When your child hesitates, shows frustration, or loses attention, the app adapts pacing, tone, and difficulty automatically.",
     },
     {
       question: "What do the parent reports include?",
@@ -248,7 +248,7 @@ export default function Home() {
                 name: "What is Komal?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Komal is a hyper-personalised digital guardian for children ages 3-12 that uses real-time behavioural AI to understand how your child feels and learns. Unlike traditional apps that only track clicks, Komal reads gaze patterns, touch interactions, and micro-expressions to adapt learning moment-by-moment."
+                  text: "Komal is a hyper-personalized digital guardian for children ages 3-12 that uses real-time behavioral AI to understand how your child feels and learns. Unlike traditional apps that only track clicks, Komal reads gaze patterns, touch interactions, and micro-expressions to adapt learning moment-by-moment."
                 }
               },
               {
@@ -457,7 +457,7 @@ export default function Home() {
                 Kids Need the Internet,<br />But Not All of It
               </h2>
               <p className="text-slate-700 sm:text-lg leading-relaxed max-w-[700px] mx-auto text-center">
-                What is fine for an adult can be confusing, scary, or harmful for a child. Komal applies age-based access across content types, using clear rules and context rather than blanket bans.
+                Online media can be confusing, scary, or harmful for a child. Komal helps you set up age-based access across 30+ content types, with clear rules rather than blanket bans.
               </p>
             </div>
           </ScrollReveal>
@@ -695,7 +695,7 @@ export default function Home() {
                 </h3>
                 <p className="text-sm md:text-base text-text-dim leading-relaxed text-center">
                   Minimal clicks; just talk.<br />
-                  Behavioural infra at scale.
+                  Behavioral infra at scale.
                 </p>
               </div>
             </ScrollReveal>
